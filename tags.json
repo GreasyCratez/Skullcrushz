@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "skullcrushz",
+  "kind": "effect",
+  "style": "distortion",
+  "family": "Drive",
+  "tags": ["distortion", "heavy", "oversampled", "gate", "pedal-style"],
+  "clap": ["audio-effect", "distortion", "gate", "stereo"],
+  "vst3": "Fx|Distortion"
+}

@@ -51,7 +51,7 @@ public:
     {
         using namespace mpc;
         auto knob = [&](const char* id, const char* name, float def) { addParam(floatParam(id, name, 0.0f, 100.0f, def, "%", 0)); };
-        addParam(floatParam("level", "Level", -24.0f, 12.0f, 0.0f, "dB", 1));
+        addParam(floatParam("level", "Level", -24.0f, 12.0f, -8.5f, "dB", 1));
         addParam(floatParam("smash", "Smash", 0.0f, 60.0f, 30.0f, "dB", 1));
         knob("body", "Body", 40);
         knob("tone", "Tone", 50);

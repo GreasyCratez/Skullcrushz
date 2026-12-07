@@ -159,6 +159,7 @@ MIT, Copyright (c) 2026 GreasyCratez ([LICENSE](LICENSE)).
 * The skin uses fonts under the SIL Open Font License, each with its licence text in [tools/fonts/](tools/fonts/).
 
 ## Changes
+* **0.3.1** (2026-12-06): level-matched against bypass (trims only: the clipped wet is a fixed height, so default Level is now -8.5 dB and the programs' Level values were reset; Funeral Bass, Dead Rails and Rectified Rot carry their own); not installed. No engine change.
 
 * **0.3.0** (2026-12-06): first public release. The BENT page is redrawn as the mod bay, and a new Patch parameter
   (appended last) re-patches the signal path while Bend is on. Bend Off is bit-identical to the stock effect.

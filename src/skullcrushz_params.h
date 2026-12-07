@@ -55,7 +55,7 @@ inline skc::Settings toSettings(const float* v)
 }
 
 constexpr float kDefaults[kNumParams] = {
-    0.0f,                                      // level
+    -8.5f,                                     // level (level-matched, 2026-12-06: the clipper output is fixed-height, so a hot wet needs ~-8 dB to sit at bypass)
     30.0f, 40.0f, 50.0f, 20.0f, 100.0f, 0.0f, // smash body tone gate mix weapon
     0.0f, 0.0f,                                // bias, live meter (off by default: no host calls from the screen thread unless the player opts in)
     0.0f,                                      // meter
@@ -75,14 +75,14 @@ constexpr Prog kPrograms[] = {
     { "Folded Ravens", 5, { { kWeapon, 2 }, { kSmash, 22 }, { kBody, 30 }, { kTone, 58 }, { kBias, 20 } } },
     { "Pegged", 4, { { kSmash, 56 }, { kBody, 55 }, { kTone, 45 }, { kGate, 40 } } },
     { "Gravel Road", 4, { { kSmash, 34 }, { kBody, 25 }, { kTone, 40 }, { kMix, 70 } } },
-    { "Funeral Bass", 5, { { kSmash, 30 }, { kBody, 90 }, { kTone, 30 }, { kGate, 25 }, { kLevel, -3 } } },
+    { "Funeral Bass", 5, { { kSmash, 30 }, { kBody, 90 }, { kTone, 30 }, { kGate, 25 }, { kLevel, -11 } } },
     { "Quiet Menace", 5, { { kSmash, 14 }, { kBody, 35 }, { kTone, 50 }, { kGate, 55 }, { kMix, 60 } } },
     { "Tin Crow", 5, { { kWeapon, 1 }, { kSmash, 30 }, { kBody, 5 }, { kTone, 85 }, { kMix, 80 } } },
     { "Parallel Pummel", 4, { { kSmash, 48 }, { kBody, 50 }, { kTone, 50 }, { kMix, 35 } } },
     { "Wall of Bone", 6, { { kWeapon, 2 }, { kSmash, 40 }, { kBody, 40 }, { kTone, 35 }, { kBias, 35 }, { kGate, 30 } } },
-    { "Bent: Dead Rails", 6, { { kSmash, 36 }, { kBend, 1 }, { kBRails, 2 }, { kBBlock, 60 }, { kBMud, 40 }, { kLevel, 4 } } },
+    { "Bent: Dead Rails", 6, { { kSmash, 36 }, { kBend, 1 }, { kBRails, 2 }, { kBBlock, 60 }, { kBMud, 40 }, { kLevel, -4 } } },
     { "Bent: Caw Caw", 6, { { kSmash, 28 }, { kBend, 1 }, { kBCaw, 55 }, { kBFinger, 30 }, { kBChatter, 20 }, { kGate, 10 } } },
-    { "Bent: Rectified Rot", 6, { { kWeapon, 1 }, { kSmash, 34 }, { kBend, 1 }, { kBRectify, 70 }, { kBChatter, 45 }, { kBRails, 1 } } },
+    { "Bent: Rectified Rot", 7, { { kWeapon, 1 }, { kSmash, 34 }, { kBend, 1 }, { kBRectify, 70 }, { kBChatter, 45 }, { kBRails, 1 }, { kLevel, -2 } } },
     { "Bent: Crossed Skulls", 6, { { kSmash, 32 }, { kBend, 1 }, { kBPatch, 2 }, { kBFinger, 20 }, { kTone, 65 }, { kGate, 10 } } },
 };
 constexpr int kNumPrograms = (int)(sizeof(kPrograms) / sizeof(kPrograms[0]));

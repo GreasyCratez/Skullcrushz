@@ -162,6 +162,7 @@ MIT, Copyright (c) 2026 GreasyCratez ([LICENSE](LICENSE)).
 * The skin uses fonts under the SIL Open Font License, each with its licence text in [tools/fonts/](tools/fonts/).
 
 ## Changes
+* **0.3.2** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.3.1** (2026-12-06): Level-matched: switching it on no longer jumps in volume against the dry signal (the clipped wet is a fixed height, so default Level is now -8.5 dB and the programs' Level values were reset; Funeral Bass, Dead Rails and Rectified Rot carry their own). No engine change.
 
 * **0.3.0** (2026-12-06): first public release. The BENT page is redrawn as the mod bay, and a new Patch parameter

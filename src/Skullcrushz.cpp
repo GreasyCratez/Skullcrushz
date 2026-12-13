@@ -14,7 +14,8 @@
 //   Engage     the footswitch (appended last in 0.2.0): Off = true bypass.
 //   BENT: Rectify, Chatter, Block, Caw, Finger, Mud, Rails, Bend.
 //
-// Threads: the audio thread never calls the host. A low-priority screen thread (the Loopsy pattern) copies the
+// Threads: the audio thread never calls the host, except to report the knobs after a preset pick
+// (gc_preset_report.h). A low-priority screen thread (the Loopsy pattern) copies the
 // engine's meter into the read-only Meter parameter about 16 times a second and tells the host, only when the
 // needle moved. "Live Meter" off stops those notifications. prepare()/reset() only raise a flag; the engine is reset
 // at the start of the next block on the audio thread.
@@ -22,6 +23,7 @@
 // MIDI: effects get no MIDI on the MPC, so there is none.
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "skullcrushz_engine.h"
 #include "skullcrushz_params.h"
 
@@ -156,7 +158,7 @@ private:
         i.name = "Skullcrushz";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('S', 'k', 'C', 'r');   // == "uid" in plugin.json
-        i.version = 1000;
+        i.version = 3020;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
@@ -216,4 +218,4 @@ private:
     bool quit_ = false;
 };
 
-MPC_PLUGIN_ENTRY(Skullcrushz)
+GC_PLUGIN_ENTRY(Skullcrushz)

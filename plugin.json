@@ -1,7 +1,7 @@
 {
   "name": "Skullcrushz",
   "manufacturer": "GreasyCratez",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "format": "vst2",
   "kind": "effect",
   "uid": "SkCr",
@@ -39,7 +39,7 @@
   ],
   "file32": "VST/skullcrushz-arm32.so",
   "file64": "VST/skullcrushz-arm64.so",
-  "description": "Brutal three-flavour distortion (Club soft clip, Blade hard clip, Hammer wavefolder), 2x oversampled, with Body, Tone, Gate, Mix and a needle meter that pegs when smashed. Inspired by Freakshow Industries' DICKSMASHER concept. Plus a circuit-bent BENT page.",
+  "description": "Brutal three-flavour distortion (Club soft clip, Blade hard clip, Hammer wavefolder), 2x oversampled, with Body, Tone, Gate, Mix and a needle meter that pegs when smashed. Plus a circuit-bent BENT page.",
   "author": "GreasyCratez",
   "url": "",
   "license": "MIT"

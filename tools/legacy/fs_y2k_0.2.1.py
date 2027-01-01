@@ -5,7 +5,7 @@ The same file is copied into the tools/ folder of every Freakshow tribute plugin
 Riftz, Tapewormz, Hidden Messagez, Tire Firez). Keep the copies identical. Each plugin's make_skin.py is only a
 SPEC (parameters, the pedal's columns, the outboard window, colours, mascot) handed to run().
 
-The layout is the family's Chase Bliss-style PEDAL page (MoodRing, Netherworld): the pedal stands upright on the left,
+The layout is the family's PEDAL page (MoodRing, Netherworld): the pedal stands upright on the left,
 its hidden / outboard controls sit in a panel on the right of the same screen, and the Q-Links are vertical columns
 (one per pedal strip, then one for the outboard window; at most four columns, at most four controls each).
 
